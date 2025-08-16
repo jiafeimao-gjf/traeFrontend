@@ -1,10 +1,12 @@
+<template>
+  <div id="app">
+    <Index />
+  </div>
+</template>
+
 <script setup>
 import Index from './views/Index.vue'
 </script>
-
-<template>
-  <Index />
-</template>
 
 <style scoped>
 /* 全局样式可以在这里添加 */
